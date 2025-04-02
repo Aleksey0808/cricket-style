@@ -4,11 +4,11 @@
     "slug": "cricketstyleios",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/ios.png",
+    "icon": "./assets/IOS-icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/ios.png",
+      "image": "./assets/IOS-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -41,7 +41,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/ios.png",
+        "foregroundImage": "./assets/IOS-icon.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.playstyle.dfd",
@@ -50,7 +50,7 @@
       ]
     },
     "web": {
-      "favicon": "./assets/ios.png"
+      "favicon": "./assets/IOS-icon.png"
     },
     "plugins": [
       [
