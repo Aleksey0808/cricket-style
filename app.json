@@ -4,11 +4,11 @@
     "slug": "cricketstyleios",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/IOS-icon.png",
+    "icon": "./assets/newIconIos.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/IOS-icon.png",
+      "image": "./assets/newIconIos.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -41,7 +41,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/IOS-icon.png",
+        "foregroundImage": "./assets/newIconIos.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.playstyle.dfd",
@@ -50,7 +50,7 @@
       ]
     },
     "web": {
-      "favicon": "./assets/IOS-icon.png"
+      "favicon": "./assets/newIconIos.png"
     },
     "plugins": [
       [
@@ -103,7 +103,7 @@
         }
       }
     },
-    "runtimeVersion": "1.0.1",
+    "runtimeVersion": "1.0.0",
     "updates": {
       "requestHeaders": {
         "expo-channel-name": "cricketstyleios"
